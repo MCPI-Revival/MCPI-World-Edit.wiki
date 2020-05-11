@@ -1,5 +1,5 @@
 # Welcome to the MCPI-World-Edit wiki!
-
+Pretty lame right now not gonna lie
 ## Commands:
 Cube
 Hcube
